@@ -1,0 +1,1 @@
+install-windowsfeature web-server -includemanagementtools
